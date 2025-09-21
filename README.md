@@ -1,2 +1,0 @@
-# NolanNeedsHelp
-INeedHelp
